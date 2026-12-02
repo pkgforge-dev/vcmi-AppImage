@@ -9,7 +9,6 @@ export ADD_HOOKS="self-updater.hook"
 export OUTPATH=./dist
 export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}|latest|*$ARCH.AppImage.zsync"
 export DESKTOP=/usr/share/applications/vcmiclient.desktop
-export ICON=/usr/share/icons/hicolor/scalable/apps/vcmiclient.svg
 # app is hardcoded in multiple places
 export PATH_MAPPING_HARDCODED='*vcmi*'
 
